@@ -49,7 +49,7 @@ variable "node_machine_type" {
 variable "node_count" {
   type        = number
   description = "Nombre de noeuds dans le node pool"
-  default     = 1
+  default     = 3
 }
 
 # Interrupteur pour les projets playground a droits restreints.
