@@ -1,0 +1,13 @@
+# Ne JAMAIS committer ces fichiers
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+key.json
+*-key.json
+crash.log
+
+# Identifiants du compte principal (gcloud auth application-default login)
+application_default_credentials.json
+adc.json
