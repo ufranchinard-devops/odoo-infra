@@ -17,6 +17,6 @@
 
 terraform {
   backend "gcs" {
-    prefix = "gke/odoo"             # dossier logique dans le bucket
+    prefix = "gke/odoo" # dossier logique dans le bucket
   }
 }
