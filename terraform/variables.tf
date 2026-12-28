@@ -9,6 +9,7 @@
 variable "project_id" {
   type        = string
   description = "Identifiant du projet GCP (ex. playground-s-11-xxxx)"
+  default     =  "stunning-crane-176911"
 }
 
 # Le playground n'autorise que certaines regions US (us-east4 par exemple).
