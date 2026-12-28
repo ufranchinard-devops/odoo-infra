@@ -15,8 +15,8 @@
 # En pipeline, il vient de la variable GitHub TF_STATE_BUCKET.
 # =============================================================================
 
-# terraform {
-#   backend "gcs" {
-#     prefix = "gke/odoo"             # dossier logique dans le bucket
-#   }
-# }
+terraform {
+  backend "gcs" {
+    prefix = "gke/odoo"             # dossier logique dans le bucket
+  }
+}
